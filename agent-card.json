@@ -1,7 +1,7 @@
 {
-  "name": "Railgate",
+  "name": "Paygate",
   "description": "Allows an agent action only when both badges are active, the Agent Card matches the on-chain hash, the action fits the owner cap, and the operator proof matches this action.",
-  "url": "https://raw.githubusercontent.com/souvik0908/startup-site/railgate-card/agent-card.json?v=1668",
+  "url": "https://raw.githubusercontent.com/souvik0908/startup-site/paygate-card/agent-card.json",
   "version": "1.0.0",
   "defaultInputModes": [
     "text/markdown",
